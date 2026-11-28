@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-28T06:52:50.036261Z",
+  "collected_at": "2026-11-28T19:40:59.681800Z",
   "github": {
     "username": "mjay-kerberos",
     "name": "Juliet Meza",
@@ -14,7 +14,7 @@
     "repos_contributed_to": 3,
     "organizations": 1,
     "year": 2026,
-    "fetched_at": "2026-11-28T06:52:50.524851",
+    "fetched_at": "2026-11-28T19:41:00.193162",
     "all_time": {
       "username": "mjay-kerberos",
       "account_created": "2019-09-27T16:09:42Z",
@@ -24,9 +24,9 @@
       "repos_contributed_to": 3,
       "total_prs_all_time": 38,
       "total_issues_all_time": 0,
-      "total_stars_received": 288,
+      "total_stars_received": 287,
       "total_forks_received": 46,
-      "fetched_at": "2026-11-28T06:52:51.688014"
+      "fetched_at": "2026-11-28T19:41:01.241601"
     }
   },
   "lastfm": {
@@ -34,15 +34,15 @@
       "username": "julie-xandria",
       "real_name": "",
       "country": "None",
-      "total_scrobbles": 10264,
+      "total_scrobbles": 10270,
       "registered": 1765297888,
       "profile_url": "https://www.last.fm/user/julie-xandria"
     },
     "listening_time": {
-      "total_scrobbles": 10264,
-      "estimated_minutes": 35924,
-      "estimated_hours": 598.7,
-      "estimated_days": 24.9,
+      "total_scrobbles": 10270,
+      "estimated_minutes": 35945,
+      "estimated_hours": 599.1,
+      "estimated_days": 25.0,
       "avg_track_duration_assumed": 3.5
     },
     "listening_time_periods": {
@@ -55,25 +55,25 @@
       },
       "1month": {
         "period": "1month",
-        "total_scrobbles": 1032,
-        "estimated_minutes": 3612,
-        "estimated_hours": 60.2,
+        "total_scrobbles": 1024,
+        "estimated_minutes": 3584,
+        "estimated_hours": 59.7,
         "avg_track_duration_assumed": 3.5
       },
       "12month": {
         "period": "12month",
-        "total_scrobbles": 10264,
-        "estimated_minutes": 35924,
-        "estimated_hours": 598.7,
+        "total_scrobbles": 10270,
+        "estimated_minutes": 35945,
+        "estimated_hours": 599.1,
         "avg_track_duration_assumed": 3.5
       }
     },
     "last_scrobble": {
-      "name": "If You Need Someone",
-      "artist": "David Kushner",
-      "uts": 1795843771,
+      "name": "temporary </3",
+      "artist": "blackbear",
+      "uts": 1795891890,
       "now_playing": false,
-      "days_ago": 0.1
+      "days_ago": 0.0
     },
     "weekly_stats": {
       "total_tracks_this_week": 239,
@@ -218,38 +218,38 @@
       ],
       "week": [
         {
-          "name": "STAYED UP",
-          "artist": "Benni",
+          "name": "3 wordzzz",
+          "artist": "blackbear",
           "playcount": 4,
-          "url": "https://www.last.fm/music/Benni/_/STAYED+UP",
+          "url": "https://www.last.fm/music/blackbear/_/3+wordzzz",
           "rank": 1
         },
         {
-          "name": "I'M IN THE BAND",
-          "artist": "Max Rickun",
+          "name": "4/e w/e",
+          "artist": "blackbear",
           "playcount": 4,
-          "url": "https://www.last.fm/music/Max+Rickun/_/I%27M+IN+THE+BAND",
+          "url": "https://www.last.fm/music/blackbear/_/4%2Fe+w%2Fe",
           "rank": 2
         },
         {
-          "name": "Flatline",
-          "artist": "5 Seconds of Summer",
-          "playcount": 3,
-          "url": "https://www.last.fm/music/5+Seconds+of+Summer/_/Flatline",
+          "name": "a_girls_A_GUN",
+          "artist": "blackbear",
+          "playcount": 4,
+          "url": "https://www.last.fm/music/blackbear/_/a_girls_A_GUN",
           "rank": 3
         },
         {
-          "name": "Here",
-          "artist": "Alessia Cara",
-          "playcount": 3,
-          "url": "https://www.last.fm/music/Alessia+Cara/_/Here",
+          "name": "temporary </3",
+          "artist": "blackbear",
+          "playcount": 4,
+          "url": "https://www.last.fm/music/blackbear/_/temporary+%3C%2F3",
           "rank": 4
         },
         {
-          "name": "3 wordzzz",
+          "name": "Trust No Girls",
           "artist": "blackbear",
-          "playcount": 3,
-          "url": "https://www.last.fm/music/blackbear/_/3+wordzzz",
+          "playcount": 4,
+          "url": "https://www.last.fm/music/blackbear/_/Trust+No+Girls",
           "rank": 5
         }
       ]
@@ -293,6 +293,6 @@
         }
       ]
     },
-    "fetched_at": "2026-11-28T06:52:53.808467"
+    "fetched_at": "2026-11-28T19:41:03.786244"
   }
 }
