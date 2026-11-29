@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T06:16:05.585115Z",
+  "collected_at": "2026-11-29T20:05:01.240827Z",
   "github": {
     "username": "mjay-kerberos",
     "name": "Juliet Meza",
@@ -14,7 +14,7 @@
     "repos_contributed_to": 3,
     "organizations": 1,
     "year": 2026,
-    "fetched_at": "2026-11-29T06:16:06.277605",
+    "fetched_at": "2026-11-29T20:05:01.843265",
     "all_time": {
       "username": "mjay-kerberos",
       "account_created": "2019-09-27T16:09:42Z",
@@ -26,7 +26,7 @@
       "total_issues_all_time": 0,
       "total_stars_received": 287,
       "total_forks_received": 46,
-      "fetched_at": "2026-11-29T06:16:07.135834"
+      "fetched_at": "2026-11-29T20:05:02.957322"
     }
   },
   "lastfm": {
@@ -34,46 +34,46 @@
       "username": "julie-xandria",
       "real_name": "",
       "country": "None",
-      "total_scrobbles": 10291,
+      "total_scrobbles": 10299,
       "registered": 1765297888,
       "profile_url": "https://www.last.fm/user/julie-xandria"
     },
     "listening_time": {
-      "total_scrobbles": 10291,
-      "estimated_minutes": 36018,
-      "estimated_hours": 600.3,
+      "total_scrobbles": 10299,
+      "estimated_minutes": 36046,
+      "estimated_hours": 600.8,
       "estimated_days": 25.0,
       "avg_track_duration_assumed": 3.5
     },
     "listening_time_periods": {
       "7day": {
         "period": "7day",
-        "total_scrobbles": 288,
-        "estimated_minutes": 1008,
-        "estimated_hours": 16.8,
+        "total_scrobbles": 280,
+        "estimated_minutes": 980,
+        "estimated_hours": 16.3,
         "avg_track_duration_assumed": 3.5
       },
       "1month": {
         "period": "1month",
-        "total_scrobbles": 1025,
-        "estimated_minutes": 3588,
-        "estimated_hours": 59.8,
+        "total_scrobbles": 1033,
+        "estimated_minutes": 3616,
+        "estimated_hours": 60.3,
         "avg_track_duration_assumed": 3.5
       },
       "12month": {
         "period": "12month",
-        "total_scrobbles": 10291,
-        "estimated_minutes": 36018,
-        "estimated_hours": 600.3,
+        "total_scrobbles": 10299,
+        "estimated_minutes": 36046,
+        "estimated_hours": 600.8,
         "avg_track_duration_assumed": 3.5
       }
     },
     "last_scrobble": {
-      "name": "BMF",
-      "artist": "SZA",
-      "uts": 1795924814,
+      "name": "Wild Kids (Live From The Minivan Tour)",
+      "artist": "The Runarounds",
+      "uts": 1795963843,
       "now_playing": false,
-      "days_ago": 0.1
+      "days_ago": 0.2
     },
     "weekly_stats": {
       "total_tracks_this_week": 248,
@@ -88,15 +88,15 @@
           "rank": 1
         },
         {
-          "name": "Dominic Fike",
-          "playcount": 226,
-          "url": "https://www.last.fm/music/Dominic+Fike",
+          "name": "Fall Out Boy",
+          "playcount": 228,
+          "url": "https://www.last.fm/music/Fall+Out+Boy",
           "rank": 2
         },
         {
-          "name": "Fall Out Boy",
+          "name": "Dominic Fike",
           "playcount": 226,
-          "url": "https://www.last.fm/music/Fall+Out+Boy",
+          "url": "https://www.last.fm/music/Dominic+Fike",
           "rank": 3
         },
         {
@@ -113,7 +113,7 @@
         },
         {
           "name": "The Runarounds",
-          "playcount": 167,
+          "playcount": 169,
           "url": "https://www.last.fm/music/The+Runarounds",
           "rank": 6
         },
@@ -293,6 +293,6 @@
         }
       ]
     },
-    "fetched_at": "2026-11-29T06:16:09.731633"
+    "fetched_at": "2026-11-29T20:05:06.340344"
   }
 }
