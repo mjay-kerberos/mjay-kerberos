@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T20:05:01.240827Z",
+  "collected_at": "2026-11-30T06:56:18.292012Z",
   "github": {
     "username": "mjay-kerberos",
     "name": "Juliet Meza",
@@ -14,7 +14,7 @@
     "repos_contributed_to": 3,
     "organizations": 1,
     "year": 2026,
-    "fetched_at": "2026-11-29T20:05:01.843265",
+    "fetched_at": "2026-11-30T06:56:18.897602",
     "all_time": {
       "username": "mjay-kerberos",
       "account_created": "2019-09-27T16:09:42Z",
@@ -26,7 +26,7 @@
       "total_issues_all_time": 0,
       "total_stars_received": 287,
       "total_forks_received": 46,
-      "fetched_at": "2026-11-29T20:05:02.957322"
+      "fetched_at": "2026-11-30T06:56:20.030267"
     }
   },
   "lastfm": {
@@ -48,16 +48,16 @@
     "listening_time_periods": {
       "7day": {
         "period": "7day",
-        "total_scrobbles": 280,
-        "estimated_minutes": 980,
-        "estimated_hours": 16.3,
+        "total_scrobbles": 262,
+        "estimated_minutes": 917,
+        "estimated_hours": 15.3,
         "avg_track_duration_assumed": 3.5
       },
       "1month": {
         "period": "1month",
-        "total_scrobbles": 1033,
-        "estimated_minutes": 3616,
-        "estimated_hours": 60.3,
+        "total_scrobbles": 1005,
+        "estimated_minutes": 3518,
+        "estimated_hours": 58.6,
         "avg_track_duration_assumed": 3.5
       },
       "12month": {
@@ -73,11 +73,11 @@
       "artist": "The Runarounds",
       "uts": 1795963843,
       "now_playing": false,
-      "days_ago": 0.2
+      "days_ago": 0.7
     },
     "weekly_stats": {
-      "total_tracks_this_week": 248,
-      "total_plays_this_week": 294
+      "total_tracks_this_week": 226,
+      "total_plays_this_week": 291
     },
     "top_artists": {
       "overall": [
@@ -293,6 +293,6 @@
         }
       ]
     },
-    "fetched_at": "2026-11-29T20:05:06.340344"
+    "fetched_at": "2026-11-30T06:56:21.690741"
   }
 }
