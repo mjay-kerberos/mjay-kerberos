@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T06:56:18.292012Z",
+  "collected_at": "2026-12-01T01:23:33.142817Z",
   "github": {
     "username": "mjay-kerberos",
     "name": "Juliet Meza",
@@ -14,7 +14,7 @@
     "repos_contributed_to": 3,
     "organizations": 1,
     "year": 2026,
-    "fetched_at": "2026-11-30T06:56:18.897602",
+    "fetched_at": "2026-12-01T01:23:33.726472",
     "all_time": {
       "username": "mjay-kerberos",
       "account_created": "2019-09-27T16:09:42Z",
@@ -26,7 +26,7 @@
       "total_issues_all_time": 0,
       "total_stars_received": 287,
       "total_forks_received": 46,
-      "fetched_at": "2026-11-30T06:56:20.030267"
+      "fetched_at": "2026-12-01T01:23:34.850907"
     }
   },
   "lastfm": {
@@ -34,56 +34,56 @@
       "username": "julie-xandria",
       "real_name": "",
       "country": "None",
-      "total_scrobbles": 10299,
+      "total_scrobbles": 10332,
       "registered": 1765297888,
       "profile_url": "https://www.last.fm/user/julie-xandria"
     },
     "listening_time": {
-      "total_scrobbles": 10299,
-      "estimated_minutes": 36046,
-      "estimated_hours": 600.8,
-      "estimated_days": 25.0,
+      "total_scrobbles": 10332,
+      "estimated_minutes": 36162,
+      "estimated_hours": 602.7,
+      "estimated_days": 25.1,
       "avg_track_duration_assumed": 3.5
     },
     "listening_time_periods": {
       "7day": {
         "period": "7day",
-        "total_scrobbles": 262,
-        "estimated_minutes": 917,
-        "estimated_hours": 15.3,
+        "total_scrobbles": 282,
+        "estimated_minutes": 987,
+        "estimated_hours": 16.4,
         "avg_track_duration_assumed": 3.5
       },
       "1month": {
         "period": "1month",
-        "total_scrobbles": 1005,
-        "estimated_minutes": 3518,
-        "estimated_hours": 58.6,
+        "total_scrobbles": 1008,
+        "estimated_minutes": 3528,
+        "estimated_hours": 58.8,
         "avg_track_duration_assumed": 3.5
       },
       "12month": {
         "period": "12month",
-        "total_scrobbles": 10299,
-        "estimated_minutes": 36046,
-        "estimated_hours": 600.8,
+        "total_scrobbles": 10332,
+        "estimated_minutes": 36162,
+        "estimated_hours": 602.7,
         "avg_track_duration_assumed": 3.5
       }
     },
     "last_scrobble": {
-      "name": "Wild Kids (Live From The Minivan Tour)",
-      "artist": "The Runarounds",
-      "uts": 1795963843,
-      "now_playing": false,
-      "days_ago": 0.7
+      "name": "4/e w/e",
+      "artist": "blackbear",
+      "uts": 1796088217,
+      "now_playing": true,
+      "days_ago": 0.0
     },
     "weekly_stats": {
-      "total_tracks_this_week": 226,
-      "total_plays_this_week": 291
+      "total_tracks_this_week": 199,
+      "total_plays_this_week": 265
     },
     "top_artists": {
       "overall": [
         {
           "name": "5 Seconds of Summer",
-          "playcount": 488,
+          "playcount": 489,
           "url": "https://www.last.fm/music/5+Seconds+of+Summer",
           "rank": 1
         },
@@ -148,7 +148,7 @@
         {
           "name": "Stateside + Zara Larsson",
           "artist": "PinkPantheress",
-          "playcount": 53,
+          "playcount": 54,
           "url": "https://www.last.fm/music/PinkPantheress/_/Stateside+%252B+Zara+Larsson",
           "rank": 1
         },
@@ -204,7 +204,7 @@
         {
           "name": "Valerie (Feat. Amy Winehouse) - Version Revisited",
           "artist": "Mark Ronson",
-          "playcount": 34,
+          "playcount": 35,
           "url": "https://www.last.fm/music/Mark+Ronson/_/Valerie+(Feat.+Amy+Winehouse)+-+Version+Revisited",
           "rank": 9
         },
@@ -218,38 +218,38 @@
       ],
       "week": [
         {
-          "name": "halo + horns (feat. Lefty Gunplay)",
+          "name": "a_girls_A_GUN",
           "artist": "blackbear",
-          "playcount": 5,
-          "url": "https://www.last.fm/music/blackbear/_/halo+%252B+horns+(feat.+Lefty+Gunplay)",
+          "playcount": 6,
+          "url": "https://www.last.fm/music/blackbear/_/a_girls_A_GUN",
           "rank": 1
         },
         {
           "name": "3 wordzzz",
           "artist": "blackbear",
-          "playcount": 4,
+          "playcount": 5,
           "url": "https://www.last.fm/music/blackbear/_/3+wordzzz",
           "rank": 2
+        },
+        {
+          "name": "halo + horns (feat. Lefty Gunplay)",
+          "artist": "blackbear",
+          "playcount": 5,
+          "url": "https://www.last.fm/music/blackbear/_/halo+%252B+horns+(feat.+Lefty+Gunplay)",
+          "rank": 3
+        },
+        {
+          "name": "Trust No Girls",
+          "artist": "blackbear",
+          "playcount": 5,
+          "url": "https://www.last.fm/music/blackbear/_/Trust+No+Girls",
+          "rank": 4
         },
         {
           "name": "4/e w/e",
           "artist": "blackbear",
           "playcount": 4,
           "url": "https://www.last.fm/music/blackbear/_/4%2Fe+w%2Fe",
-          "rank": 3
-        },
-        {
-          "name": "a_girls_A_GUN",
-          "artist": "blackbear",
-          "playcount": 4,
-          "url": "https://www.last.fm/music/blackbear/_/a_girls_A_GUN",
-          "rank": 4
-        },
-        {
-          "name": "britney in 07",
-          "artist": "blackbear",
-          "playcount": 4,
-          "url": "https://www.last.fm/music/blackbear/_/britney+in+07",
           "rank": 5
         }
       ]
@@ -293,6 +293,6 @@
         }
       ]
     },
-    "fetched_at": "2026-11-30T06:56:21.690741"
+    "fetched_at": "2026-12-01T01:23:37.022814"
   }
 }
