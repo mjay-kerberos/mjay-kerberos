@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-01T01:23:33.142817Z",
+  "collected_at": "2026-12-02T10:22:02.907088Z",
   "github": {
     "username": "mjay-kerberos",
     "name": "Juliet Meza",
@@ -14,7 +14,7 @@
     "repos_contributed_to": 3,
     "organizations": 1,
     "year": 2026,
-    "fetched_at": "2026-12-01T01:23:33.726472",
+    "fetched_at": "2026-12-02T10:22:03.559551",
     "all_time": {
       "username": "mjay-kerberos",
       "account_created": "2019-09-27T16:09:42Z",
@@ -26,7 +26,7 @@
       "total_issues_all_time": 0,
       "total_stars_received": 287,
       "total_forks_received": 46,
-      "fetched_at": "2026-12-01T01:23:34.850907"
+      "fetched_at": "2026-12-02T10:22:04.598927"
     }
   },
   "lastfm": {
@@ -294,5 +294,8 @@
       ]
     },
     "fetched_at": "2026-12-01T01:23:37.022814"
-  }
+  },
+  "errors": [
+    "lastfm collection failed"
+  ]
 }
